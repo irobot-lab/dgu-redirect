@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interactive Robotics Lab</title>
+<link rel="canonical" href="https://irobot.dongguk.edu/">
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:36rem;margin:20vh auto;padding:0 1.5rem;color:#1a1a1a}a{color:#b5400a}</style>
+<script>
+(function(){
+  var to='https://irobot.dongguk.edu/index.html',now=Date.now(),last=0;
+  try{last=+sessionStorage.getItem('moved')||0;sessionStorage.setItem('moved',now)}catch(e){}
+  // Came straight back: stop here and show the link instead of looping.
+  if(now-last>15000)location.replace(to);
+})();
+</script>
+</head>
+<body>
+<h1>Interactive Robotics Lab</h1>
+<p>Our website is at <a href="https://irobot.dongguk.edu/index.html">irobot.dongguk.edu</a>.</p>
+<p lang="ko">홈페이지 주소는 <a href="https://irobot.dongguk.edu/index.html">irobot.dongguk.edu</a>입니다.</p>
+</body>
+</html>
